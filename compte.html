@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>connection UCAD</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        section{
+            width: 50%;
+            border: 1px solid;
+            margin-left: 25%;
+            
+        }
+        h4{
+            text-align: center;
+            padding: 10px;
+            background-color: lightgray;
+        }
+
+        #infos{
+            padding:  10px;
+            background-color: rgb(82, 191, 227);
+            color: rgb(35, 103, 145);
+            margin: 5px;
+            border-radius: 5px;
+        }
+
+        .input-icon {
+            position: relative;
+            margin: 20px;
+            display: flex;
+            align-items: center;
+        }
+
+        .input-icon::before {
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 16px;
+            color: #808080;
+            z-index: 2;
+            pointer-events: none;
+            width: 40px;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #f5f5f5;
+            border-top-left-radius: 4px;
+            border-bottom-left-radius: 4px;
+            border-right: 1px solid #e0e0e0;
+        }
+
+        .input-icon.user-icon::before {
+            content: '\f007';
+        }
+
+        .input-icon.password-icon::before {
+            content: '\f023';
+        }
+
+        input{
+            width: 90%;
+            padding: 10px;
+            padding-left: 50px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            outline: none;
+            transition: box-shadow 0.3s ease, border-color 0.3s ease;
+            background-color: white;
+        }
+
+        input:focus {
+            box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+            border-color: #007bff;
+        }
+
+        .btn{
+            margin-left: 80%;
+        }
+
+        button{
+            padding: 6px;
+            color: white;
+            border-radius: 5px;
+        }
+
+        .btn button{
+             background-color:rgb( 152, 198, 247);
+             border-color: rgb( 152, 198, 247);
+
+        }
+
+        .mp {
+             background-color:rgb(248, 196, 101);
+             border-color: rgb(248, 196, 101);
+
+        }
+
+        .md {
+             background: #337ab7;
+             border-color: #337ab7;
+        }
+        .ld {
+            background: #5cb85c;
+            border-color: #5cb85c;
+            padding: 6px;
+            border-radius: 5px;
+        }
+
+
+        form{
+           padding: 50px;
+         }
+
+        .liens{
+            background-color: #f4f4f4;
+            padding: 12px;
+        }
+       
+    </style>
+</head>
+<body>
+    <section>
+        <h4>Espace étudiant</h4>
+        <div id="infos">
+            Veuillez renseigner le nom d'utilisateur et le mots de passe 
+        </div>
+        <form>
+            <div class="input-icon user-icon">
+                           
+                <input type="text" name="nom" placeholder="Nom d'utilisiateur">
+            </div>
+             <div class="input-icon password-icon">
+                
+                <input type="password" name="mp" placeholder="mots de passe">
+            </div>
+            <div class="btn">
+               <button>Se connecter</button>
+            </div>
+            
+        </form>
+        <div class="liens">
+            <button class="mp"> Mot de passe oublier </button>
+            <button class="md">Vérifier autorisation ? </button>
+            <a href="connection.html" class="ld">Créer un compte</a>
+        </div>
+
+    </section>
+</body>
+</html>
